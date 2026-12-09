@@ -1,52 +1,74 @@
 <div align="center">
-  <h1>Hi, I'm Alan (DeadAVA) 👋</h1>
-  <p><b>Web Developer & Video Game Developer</b></p>
-  <p>Building full-stack products, backend systems, and games — from academic exercises to production-shaped SaaS apps.</p>
+
+# Alan Villalobos Aranda
+
+**Full Stack Developer · Webmaster · IT & Network Support**
+
+Ensenada, Baja California, Mexico 🇲🇽 · B.S. in Computer Science (UABC)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alanvillalobosmx-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alanvillalobosmx/)
+[![Forever Redwood](https://img.shields.io/badge/Working%20at-Forever%20Redwood-8B2E1A?style=for-the-badge)](https://www.foreverredwood.com)
+
 </div>
 
+---
+
+## 👋 About me
+
+I build web and mobile products end to end: database, backend, UI, payments, deployment and AI features.
+
+- 🌲 **Webmaster / Full Stack Developer at [Forever Redwood](https://www.foreverredwood.com)**: I run the e-commerce store, the sales back office/CRM and the production ERP (PHP, OpenCart, MySQL).
+- 💼 **Freelance**: marketplace apps and business websites for real clients (Flask, FastAPI, Next.js, React Native).
+- 🖧 **Background in IT & networking**: technical support, IP addressing and subnetting, switches and network topologies at Hutchinson Seal de México.
+- 🏆 Finalist at the **Elegis-Tech³ Hackathon** with an AI assistant built on RAG.
+
+> **ES:** Desarrollador Full Stack y Webmaster en Forever Redwood. Construyo aplicaciones web y móviles de punta a punta, también como freelance, y tengo experiencia en soporte técnico y redes. Licenciado en Ciencias Computacionales por la UABC.
+
+---
+
+## 🛠️ Tech stack
+
 <p align="center">
-  <a href="https://www.instagram.com/alansitohot69/"><img src="https://github.com/DeadAVA/DeadAVA/assets/107895779/f2be3e91-1fb7-4911-9472-318dceb164e0" height="32" alt="Instagram"/></a>
-  &nbsp;
-  <a href="https://www.twitch.tv/alansitohot69"><img src="https://github.com/DeadAVA/DeadAVA/assets/107895779/28943653-a3d4-410f-8879-053bcb6b32fd" height="32" alt="Twitch"/></a>
-  &nbsp;
-  <a href="https://www.tiktok.com/@alansitohot69"><img src="https://github.com/DeadAVA/DeadAVA/assets/107895779/1843b8b6-807d-4722-a0e3-27ff8b3dcbaa" height="32" alt="TikTok"/></a>
+  <img src="https://skillicons.dev/icons?i=php,python,ts,js,html,css,cpp,react,nextjs,nodejs,flask,fastapi,django,tailwind,mysql,postgres,sqlite,mongodb,prisma,docker,git,githubactions,linux&perline=12" alt="Tech stack" />
 </p>
 
----
-
-## About / Sobre mí
-
-**EN:** I'm a Web Developer and Video Game Developer based in Mexico. I like shipping practical, working software end-to-end — from the database schema to the UI — and iterating fast. My recent work spans a full SaaS platform (auth, payments, AI integration), backend systems for real operational use cases (lab management, academic scheduling), an AI-assisted safety application, and 2D/networked games.
-
-**ES:** Soy Desarrollador Web y de Videojuegos, radicado en México. Me gusta construir software práctico de punta a punta —desde el esquema de base de datos hasta la interfaz— e iterar rápido. Mi trabajo reciente incluye una plataforma SaaS completa (auth, pagos, integración con IA), sistemas backend para casos de uso operativos reales (gestión de laboratorio, horarios académicos), una aplicación de IA con enfoque social, y juegos 2D/en red.
-
-## Tech stack
-
-**Frontend:** TypeScript · React · Next.js · Tailwind CSS
-**Backend:** Python · Flask · Node.js · REST APIs
-**Data:** PostgreSQL · SQLite · Prisma · SQLAlchemy
-**Other:** C++ (OOP) · Docker · Stripe · NextAuth · Pygame · Claude/Anthropic API
-
-## Featured projects / Proyectos destacados
-
-| Proyecto | Descripción |
+| Area | Tools |
 |---|---|
-| 🎓 **[Vertex Academic](https://github.com/DeadAVA/Vertex)** | Plataforma SaaS de aprendizaje de matemáticas: cursos, solver asistido por IA (Claude), suscripciones con Stripe y panel admin. Next.js + Prisma + PostgreSQL. |
-| 💈 **[JBarberConect](https://github.com/DeadAVA/JBarberConect)** | Marketplace de barberos a domicilio y locales fijos: agenda en tiempo real, seguimiento en vivo, pagos, planes de suscripción y cumplimiento fiscal. Flask + FastAPI. *(vitrina — código privado)* |
-| 🧪 **[FICOTOX](https://github.com/DeadAVA/FICOTOX)** | Sistema web de gestión de laboratorio: inventario, muestras, trazabilidad, SSO corporativo y respaldos automáticos. Flask + SQLAlchemy. |
-| 🛒 **[Ecommerce Platform](https://github.com/DeadAVA/ecommerce)** | Plataforma de comercio electrónico con carrito, checkout, pagos vía PayPal y cálculo de envío por zonas. Flask + MySQL. |
-| 📅 **[Gestor de Horarios](https://github.com/DeadAVA/Gestor-de-Horarios)** | Sistema académico de horarios con reglas de negocio, migraciones, pruebas automatizadas y exportaciones a Excel/Word/PDF. Flask + SQLite. |
-| 🗣️ **[Voz Segura IA](https://github.com/DeadAVA/Voz-Segura-IA)** | Asistente conversacional con RAG (FAISS) que orienta a víctimas de violencia política de género y genera su denuncia en PDF. |
-
-Ver todos los repositorios: [github.com/DeadAVA?tab=repositories](https://github.com/DeadAVA?tab=repositories)
+| **Backend** | PHP · Python (Flask, FastAPI, Django) · Node.js · REST APIs |
+| **Frontend & mobile** | TypeScript · React · Next.js · React Native (Expo) · Tailwind CSS |
+| **Data** | MySQL / MariaDB · PostgreSQL · SQLite · Prisma · SQLAlchemy |
+| **Payments & integrations** | Stripe · Authorize.Net · Square · Firebase Cloud Messaging · GA4 / Tag Manager |
+| **AI** | Claude API (Anthropic) · RAG with FAISS · Ollama |
+| **DevOps** | Docker · GitHub Actions CI/CD · Linux VPS · Apache · Caddy |
+| **Networking** | TCP/IP · subnetting · OSI model · switches · topologies |
 
 ---
 
-## ⚙️ GitHub Analytics
+## 💼 Professional work
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🌲 **[Forever Redwood](https://www.foreverredwood.com)** *(private, org FR-Services)* | E-commerce store with a live-priced 3D product configurator, sales CRM, delivery route planning, production ERP and help desk. | PHP · OpenCart · MySQL · JS |
+| 💈 **[J.BarberConect](https://github.com/DeadAVA/JBarberConect)** *(freelance, case study)* | Barber marketplace for web, iOS and Android: booking, live tracking, Stripe payments, push notifications, CI/CD. | Flask · FastAPI · MariaDB · React Native |
+| 🏠 **TERRALTO Real Estate** *(freelance, private)* | Property catalog with map search, CRM and admin panel, deployed with Docker on a VPS. | Next.js · Prisma · MySQL · Docker |
+
+## 🎓 Academic, research & hackathon projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🧪 **[FICOTOX](https://github.com/DeadAVA/FICOTOX)** | Laboratory management system (UABC – CICESE partnership): inventory, samples, results, roles, audit log and backups. | TypeScript · Node.js · SQL |
+| 🌊 **SIAT** *(private)* | Environmental monitoring portal (UABC – CICESE partnership) with sampling records and interactive maps. | Django · Wagtail · PostgreSQL |
+| 🗣️ **[Voz Segura IA](https://github.com/DeadAVA/Voz-Segura-IA)** | 🏆 Hackathon finalist. AI assistant with RAG that guides victims of gender-based political violence and generates their complaint as a PDF. | Flask · FAISS · Ollama |
+| 🎓 **[Vertex Academic](https://github.com/DeadAVA/Vertex)** | Math learning SaaS with an AI step-by-step solver and Stripe subscriptions. | Next.js · Prisma · PostgreSQL |
+| 📅 **[Gestor de Horarios](https://github.com/DeadAVA/Gestor-de-Horarios)** | Academic scheduling system with business rules, tests and Excel/Word/PDF exports. | Flask · SQLite |
+| 🛒 **[Ecommerce Platform](https://github.com/DeadAVA/ecommerce)** | Online store with cart, PayPal checkout and zone-based shipping by postal code. | Flask · MySQL |
+
+## 🎮 Games & fundamentals
+
+[Strawberry Game](https://github.com/DeadAVA/StraberryGame) (Pygame platformer) · [Tic-Tac-Toe Online](https://github.com/DeadAVA/Juego-Online) (TCP sockets) · [Hospital Simulation](https://github.com/DeadAVA/Simulacion-Hospital) (C++ OOP) · [Tree Taxonomy](https://github.com/DeadAVA/Taxonomia_Arboles) (C++ + JSON)
+
+---
 
 <p align="center">
-<a href="https://github.com/DeadAVA">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DeadAVA&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DeadAVA&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <img src="https://streak-stats.demolab.com?user=DeadAVA&theme=default&hide_border=true" alt="GitHub streak" />
 </p>
